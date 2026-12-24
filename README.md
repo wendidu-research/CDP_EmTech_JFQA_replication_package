@@ -143,7 +143,7 @@ Stata (the authors used Stata 19.5) with the packages `reghdfe`, `ftools`, `esto
 
 ## How to run
 
-The pipeline starts from the sentence-level transcript files (step 1). If only the XML transcripts are available, first build the sentence files with the optional step 0: `python code/00_split_sentences.py 16`.
+The pipeline starts from the sentence-level transcript files (step 1). If only the XML transcripts are available, first build the sentence files with the optional step 0: `python code/00_split_sentences.py 16`. The two fine-tuned classifiers are attached to release `v1.0` of the GitHub repository; unzip both into `models/` before running step 3.
 
 From the package root:
 
