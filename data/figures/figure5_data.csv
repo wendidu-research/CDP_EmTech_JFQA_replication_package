@@ -1,0 +1,972 @@
+cpc_section,technology,references
+A,3 D Printing,30
+A,3D Bioprinting,3
+A,3D Printing,782
+A,A Bioplastic,38
+A,A Powered Exoskeleton,1
+A,A Prosthesis,4
+A,Amorphous Metal,1
+A,An Exoskeleton,1
+A,An Oncolytic Virus,1
+A,Anti Gravity,3
+A,Antigravity,2
+A,Bioplastics,96
+A,Biosensor,22
+A,Biosensors,12
+A,Biotechnology,384
+A,Brain Computer Interface,7
+A,Brain Computer Interfaces,3
+A,Brain Mapping,5
+A,Cancer Genomics,4
+A,Conductive Polymer,12
+A,Conductive Polymers,3
+A,Cryoprotectant,2
+A,Cultured Meat,13
+A,E Textile,365
+A,E Textiles,110
+A,Electroencephalography,1
+A,Energy Harvesting,49
+A,Epigenetic,3
+A,Epigenetics,2
+A,Exoskeleton,13
+A,Exoskeletons,9
+A,Flexible Electronics,8
+A,Full Genome Sequencing,5
+A,Genetic Engineering,12
+A,Genetically Modified Food,2
+A,Genome Editing,48
+A,Immunotherapies,230
+A,Immunotherapy,989
+A,Immunotherapy  S,18
+A,Internet Tv,30
+A,Ion Drive,1683
+A,Liquid Biopsies,18
+A,Lithium Ion Batteries,27
+A,Lithium Iron Phosphate Battery,1
+A,Lithium Metal Batteries,1
+A,Metabolomics,8
+A,Microfluidic Technology,2
+A,Microfluidics,173
+A,Molecular Imaging,64
+A,Nanofiber,12
+A,Nanomedicine,32
+A,Nanomedicines,2
+A,Nanotechnologies,1
+A,Next Generation Display,2
+A,OLED Da,19
+A,Oncolytic Virus,33
+A,Oncolytic Viruses,21
+A,Pav,2
+A,Powered Exoskeleton,1
+A,Precision Agriculture,63
+A,Prosthesis,52
+A,Prosthetic,180
+A,Regenerative Medicine,588
+A,Robot Assisted Surgery,4
+A,Robotic Assisted Surgeries,1
+A,Robotic Surgery,199
+A,Robotically Assisted Surgery,1
+A,Slack,192
+A,Smart Fabrics,1
+A,Solid State Batteries,6
+A,Solid State Battery,6
+A,Sonic Weapon,30
+A,Stem Cell Therapies,5
+A,Stem Cell Therapy,55
+A,Stem Cell Treatment,1
+A,Super Capacitor,2
+A,Supercapacitors,1
+A,Suspended Animation,5
+A,Synthetic Biology,197
+A,Telepresence,100
+A,The Cultured Meat,2
+A,The Immunotherapy,48
+A,The Optical Fiber,4
+A,These Nanomaterials,2
+A,Tissue Engineering,12
+A,Vertical Farm,20
+A,Vertical Farming,16
+A,Video Telepresence,4
+B,3 D Printers,57
+B,3 D Printing,30
+B,3D Bioprinting,3
+B,3D Printers,141
+B,3D Printing,782
+B,4D Printing,1
+B,A Powered Exoskeleton,1
+B,A Self Driving Truck,1
+B,A Small Satellite,3
+B,Additive Manufacturing,98
+B,Aerogel,324
+B,Aerogels,99
+B,Airless Tire,2
+B,Airless Tires,2
+B,Autonomous Driving,49
+B,Autonomous Vehicles,250
+B,Bioplastic,65
+B,Car To Car Communication,2
+B,Electric Automobiles,3
+B,Electric Cars,88
+B,Electric Vehicle,1706
+B,Electric Vehicles,912
+B,Environmental Chamber,1
+B,Flying Car,7
+B,Green Hydrogen,483
+B,Hydrogen Economy,5
+B,Hypersonic Weapon,21
+B,Hypersonic Weapons,15
+B,Inkjet Manufacturing,2
+B,Lab On A Chip,3
+B,Lithium Iron Phosphate Batteries,5
+B,Maglev,4
+B,Magnetic Levitation,2
+B,Microfluidic,42
+B,Microfluidic Technology,2
+B,Microfluidics A,10
+B,Microfluidics Based,1
+B,Mobile Robots,9
+B,Nanofiber,12
+B,Personal Aircraft,1
+B,Powered Exoskeleton,1
+B,Project Loon,40
+B,Quantified Self,1
+B,Reusable Launch Vehicle,1
+B,Robotic Surgery,199
+B,Robotically Assisted Surgery,1
+B,Small Satellite,67
+B,Small Satellites,26
+B,Smart Highway,15
+B,Smart Road,1
+B,Solar Fuel,1
+B,Solar Sail,1
+B,Solar Sails,1
+B,Sonic Weapon,30
+B,Sonic Weapons,18
+B,Spaceplane,1
+B,Superalloy,25
+B,Synthetic Diamond,9
+B,Synthetic Diamonds,4
+B,The Aerogel,31
+B,The Cruise Missile,1
+B,The Life Extension,11
+B,The Quantum Computer,1
+B,Vehicle To Vehicle Communication,4
+B,Vertical Farm,20
+B,Vertical Farming,16
+C,3 D Transistors,3
+C,3D Transistors,10
+C,A Bioplastic,38
+C,Aerogels,99
+C,Amorphous Metal,1
+C,An Oncolytic Virus,1
+C,Bio Fuels,9
+C,Biofuel,480
+C,Biofuels,461
+C,Bioplastic,65
+C,Bioplastics,96
+C,Biosensor,22
+C,Biosensor Technology,2
+C,Biosensors,12
+C,Biosphere,47
+C,Biotechnology,384
+C,Cancer Genomics,4
+C,Concentrated Solar Power Plants,2
+C,Concentrating Solar Power,6
+C,Cryoprotectant,2
+C,E Textile,365
+C,E Textiles,110
+C,Epigenetic,3
+C,Epigenetics,2
+C,Exoskeletons,9
+C,Flexible Displays,4
+C,Force Field,18
+C,Full Genome Sequencing,5
+C,Genetic Engineering,12
+C,Genetically Modified Foods,1
+C,Genome Editing,48
+C,Genome Sequencing,371
+C,Geothermal Power,4
+C,Gpt 3,8
+C,Green Hydrogen,483
+C,Hydrogen Economy,5
+C,Immunotherapies,230
+C,Immunotherapy,989
+C,Immunotherapy  S,18
+C,Lab On A Chip,3
+C,Life Extension,321
+C,Liquid Biopsies,18
+C,Liquid Biopsy,217
+C,Micro Fuel Cells,18
+C,Microfluidic,42
+C,Microfluidics,173
+C,Microfluidics A,10
+C,Microfluidics Based,1
+C,Microfluidics Technology,5
+C,Molecular Imaging,64
+C,Nanomaterial,25
+C,Nanomaterials,80
+C,Nanomedicine,32
+C,Nanomedicines,2
+C,Nanotech,18
+C,Nanotechnologies,1
+C,Next Generation Display,2
+C,Oled Devices,3
+C,Oncolytic Virus,33
+C,Oncolytic Viruses,21
+C,Personalized Medicine,409
+C,Prosthetic,180
+C,Quantum Dots,4
+C,Regenerative Medicine,588
+C,Robot Assisted Surgery,4
+C,Solar Fuel,1
+C,Stem Cell Therapies,5
+C,Stem Cell Therapy,55
+C,Stem Cell Treatment,1
+C,Superalloy,25
+C,Synthetic Biology,197
+C,Synthetic Genomics,12
+C,The Aerogel,31
+C,The Biotechnology,52
+C,The Genetic Engineering,1
+C,The Hydrogen Economy,4
+C,The Immunotherapy,48
+C,The OLED,278
+C,These Nanomaterials,2
+C,Tissue Engineering,12
+C,Vitrification,3
+C,Whole Genome Sequencing,298
+E,A Solid State Battery,2
+E,Geothermal Energy,4
+E,Geothermal Power,4
+E,Hydrogen Economy,5
+E,Synthetic Diamond,9
+E,Synthetic Diamonds,4
+E,The Hydrogen Economy,4
+F,3 D Printing,30
+F,3D Printing,782
+F,Additive Manufacturing,98
+F,Alternative Fuel Vehicle,35
+F,Alternative Fuel Vehicles,30
+F,An Exoskeleton,1
+F,Concentrated Solar Power,26
+F,Concentrated Solar Power Plants,2
+F,Concentrating Solar Power,6
+F,Cruise Missile,25
+F,Cruise Missiles,15
+F,Directed Energy Weapon,7
+F,Directed Energy Weapons,5
+F,Edge AI,36
+F,Exoskeleton,13
+F,Flywheel Energy Storage,2
+F,Geothermal Energy,4
+F,High Temperature Superconductivity,1
+F,LED Lamp,38
+F,Laser Weapon,9
+F,Laser Weapons,2
+F,Ocean Thermal Energy,3
+F,Ocean Thermal Energy Conversion,3
+F,Power Harvesting,3
+F,Software Assurance,40
+F,Sonic Weapon,30
+F,Sonic Weapons,18
+F,Superalloy,25
+F,The Cruise Missile,1
+F,The Hydrogen Economy,4
+F,The Life Extension,11
+F,Xbrl,5
+G,3 D Printers,57
+G,3D Display,5
+G,3D Displays,1
+G,3D Printers,141
+G,3D Scanners,2
+G,4D Printing,1
+G,4G,4911
+G,5G,12741
+G,802.11Ax,19
+G,802.11G,29
+G,A Digital Twin,14
+G,A Flexible Display,1
+G,A Hosted Virtual Desktop,1
+G,A Lithium Ion Battery,4
+G,A Metamaterial,1
+G,A Powered Exoskeleton,1
+G,A Quantum Computer,1
+G,A Quantum Dot,2
+G,A Self Driving Car,1
+G,A Self Driving Truck,1
+G,A Service Oriented Architecture,19
+G,A Small Satellite,3
+G,A Smart Speaker,6
+G,A Smart Workspace,1
+G,A Solid State Drive,5
+G,A Virtual Assistant,1
+G,AR Cloud,53
+G,Activity Stream,3
+G,Activity Streams,1
+G,Aerogel,324
+G,Airborne Laser,1
+G,Airborne Networking,11
+G,Airless Tire,2
+G,Airless Tires,2
+G,Ajax,81
+G,Alternative Fuel Vehicle,35
+G,Alternative Fuel Vehicles,30
+G,Ambient Intelligence,6
+G,An Airborne Network,1
+G,An Electric Car,11
+G,Android,3175
+G,Answering Machine,1
+G,Anti Gravity,3
+G,Antigravity,2
+G,Apple Pay,271
+G,Artificial Intelligence,605
+G,Augmented Intelligence,13
+G,Augmented Reality,1025
+G,Autonomous Car,45
+G,Autonomous Driving,49
+G,Autonomous Mobile Robots,5
+G,Autonomous Vehicles,250
+G,BYOD,157
+G,Behavioral Economics,15
+G,Big Data,2438
+G,Biometric,471
+G,Biometric Information,7
+G,Biometrics,437
+G,Biosensor,22
+G,Biosensor Technology,2
+G,Biosensors,12
+G,Blockchain,1027
+G,Blockchain Or Distributed Ledger Technology,1
+G,Brain Computer Interface,7
+G,Brain Computer Interfaces,3
+G,Brain Mapping,5
+G,Business Process Management Suites,1
+G,Car To Car Communication,2
+G,Carbon Nanotube,37
+G,Carbon Nanotubes,25
+G,Cloud Computing,1802
+G,Cognitive Computing,28
+G,Collective Intelligence,1
+G,Commercial Drones,5
+G,Commercial Uavs,1
+G,Complex Event Processing,15
+G,Computer Generated Images,2
+G,Concentrated Solar Power,26
+G,Concentrating Solar Power,6
+G,Connected Home,654
+G,Consumerization,61
+G,Content Analytics,1
+G,Conversational Ai Platform,3
+G,Conversational Interfaces,3
+G,Corporate Blogs,1
+G,Crowdsourcing,11
+G,Cruise Missile,25
+G,Cruise Missiles,15
+G,Cryptocurrency,274
+G,Data Mining,18
+G,Data Science,126
+G,Deep Learning,490
+G,Desktop Search,10
+G,Differential Privacy,1
+G,Digital Currency,49
+G,Digital Money,17
+G,Digital Rights Management,12
+G,Digital Security,5
+G,Digital Twin,66
+G,Directed Energy Weapon,7
+G,Distributed Ledger,33
+G,Distributed Ledgers,1
+G,Distributed Storage,1
+G,Drone,391
+G,E Book Readers,22
+G,E Bookreaders,1
+G,Ebook Readers,6
+G,Edge  Analytics,2
+G,Edge AI,36
+G,Edge Analytics,2
+G,Edge Computing,44
+G,Educational Technology,38
+G,Electric Automobile,3
+G,Electric Car,155
+G,Electric Cars,88
+G,Electroencephalography,1
+G,Electronic Ink,1
+G,Electronic Paper,3
+G,Energy Harvesting,49
+G,Enterprise Instant Messaging,1
+G,Environmental Chamber,1
+G,Environmental Design,1
+G,Exascale Computing,4
+G,Exoskeleton,13
+G,Exoskeletons,9
+G,Extensible Business Reporting Language,1
+G,Extreme Sport,1
+G,Extreme Sports,1
+G,Fishfinders,1
+G,Flexible Display,9
+G,Flexible Displays,4
+G,Flexible Electronics,8
+G,Flying Car,7
+G,Force Field,18
+G,Fusion Power,6
+G,Galileo,9
+G,Gamification,41
+G,Genetically Modified Food,2
+G,Genetically Modified Foods,1
+G,Gesture Control,20
+G,Gesture Controlled,2
+G,Gesture Recognition,119
+G,Google Glass,1
+G,Gpt 3,8
+G,Green Hydrogen,483
+G,Green IT,16
+G,Grid Computing,93
+G,Group Buying,34
+G,HTML5,66
+G,Hibernation,41
+G,High Temperature Superconductors,7
+G,Holographic Display,6
+G,Holographic Displays,5
+G,Holography,6
+G,Hosted Virtual Desktops,1
+G,Hybrid Cloud Computing,25
+G,Hybrid Cloud Services,8
+G,Hypersonic Weapon,21
+G,Hypersonic Weapons,15
+G,IPv6,28
+G,Idea Management,1
+G,Image Recognition,7
+G,Immersive Virtual Reality,7
+G,In  Memory Analytics,7
+G,In Memory Analytics,7
+G,Instant Messaging,110
+G,Interactive Tv,18
+G,Internet Of Things,1936
+G,Internet Tv,30
+G,IoT Platform,165
+G,Ion Drive,1683
+G,Iot Platforms,21
+G,Jet Pack,4
+G,Jetpack,6
+G,Knowledge Graph,72
+G,Knowledge Graphs,1
+G,LED,2743
+G,Lab On A Chip,3
+G,Laser Weapon,9
+G,Laser Weapons,2
+G,Li Fi,4
+G,Life Extension,321
+G,Lifi,1
+G,Light Emitting Diode,4
+G,Light Emitting Diodes,4
+G,Liquid Biopsies,18
+G,Liquid Biopsy,217
+G,Lithium Ion Batteries,27
+G,Lithium Ion Battery,38
+G,Lithium Iron Phosphate Batteries,5
+G,Lithium Metal Batteries,1
+G,Location Aware Applications,3
+G,Location Intelligence,18
+G,Machine Learning,1866
+G,Machine Translation,37
+G,Machine Vision,618
+G,Maglev,4
+G,Mashup,2
+G,Mashups,1
+G,Media Tablet,6
+G,Media Tablets,7
+G,Memristor,1
+G,Memristors,1
+G,Mesh Networks,6
+G,Metabolomics,8
+G,Metamaterial,3
+G,Metamaterials,1
+G,Micro Fuel Cells,18
+G,Microfluidic,42
+G,Microfluidic Technology,2
+G,Microfluidics,173
+G,Microfluidics A,10
+G,Microfluidics Based,1
+G,Microfluidics Technology,5
+G,Mixed Reality,54
+G,Mobile 3 D,1
+G,Mobile Collaboration,10
+G,Mobile Robots,9
+G,Multimedia Messaging Service,14
+G,NFC,553
+G,Nanomaterial,25
+G,Nanomaterials,80
+G,Nanotech,18
+G,Nanotechnologies,1
+G,Nanotechnology,83
+G,Nanotube,47
+G,Nanotubes,5
+G,Natural Language Processing,2
+G,Neuromorphic Computing,4
+G,Next Generation Display,2
+G,Next Generation Memory,3
+G,Nfc Payment,4
+G,OLED,1696
+G,OLED Da,19
+G,OLED Displays,138
+G,OLED Technology,127
+G,Oculus Rift,7
+G,Oculus Vr,2
+G,Online Video,92
+G,Optical Computing,1
+G,Optical Fiber,32
+G,Optical Fibers,1
+G,Optical Fibre,1
+G,Optical Transistor,1
+G,Organic Light Emitting Diode,5
+G,Pav,2
+G,Personal Analytics,1
+G,Personalized Medicine,409
+G,Pervasive Wireless,7
+G,Phase Change Memory,2
+G,Podcasting,25
+G,Power Harvesting,3
+G,Precision Agriculture,63
+G,Predictive Analytics,147
+G,Prescriptive Analytics,7
+G,Private Cloud  Computing Services,1
+G,Private Cloud Computing,12
+G,Private Cloud Computing Services,1
+G,Private Cloud Services,10
+G,Quantified Self,1
+G,Quantum Computer,9
+G,Quantum Computers,11
+G,Quantum Computing,81
+G,Quantum Dot,23
+G,Quantum Dots,4
+G,Radio Frequency Identification,18
+G,Really Simple Syndication,1
+G,Realtime Search,2
+G,Resistive Random Access Memory,1
+G,Reusable Launch Vehicle,1
+G,Rfid (Item),5
+G,Robot Assisted Surgery,4
+G,Robotically Assisted Surgery,1
+G,SOA,434
+G,Self Driving Car,136
+G,Semantic Web,1
+G,Service Oriented Architecture,105
+G,Simple Syndication,1
+G,Slack,192
+G,Small Satellites,26
+G,Smart Fabric,1
+G,Smart Fabrics,1
+G,Smart Grids,36
+G,Smart Highway,15
+G,Smart Road,1
+G,Smart Speaker,220
+G,Smart Watches,19
+G,Smart Workspace,7
+G,Smartphone,362
+G,Smartphones,62
+G,Social Analytics,11
+G,Social Network Analysis,1
+G,Social TV,19
+G,Software Assurance,40
+G,Solid State Batteries,6
+G,Solid State Battery Technology,1
+G,Solid State Drive,215
+G,Solid State Drives,123
+G,Spaceplane,1
+G,Speech Recognition,165
+G,Spintronics,17
+G,Stealth Technology,5
+G,Super Capacitor,2
+G,Supercapacitors,1
+G,Suspended Animation,5
+G,Synthetic Data,1
+G,Synthetic Diamond,9
+G,Synthetic Diamonds,4
+G,Synthetic Genomics,12
+G,T Ram,3525
+G,T Rays,1
+G,Tablet PC,108
+G,Tablet PCs,64
+G,Tesla Autopilot,1
+G,Text Analytics,13
+G,Text Mining,1
+G,The  Liquid Biopsy,26
+G,The Biometrics,13
+G,The Cruise Missile,1
+G,The Digital Twin,3
+G,The Jet Pack,1
+G,The Jetpack,3
+G,The Life Extension,11
+G,The Light Emitting Diode,1
+G,The Lithium Ion Battery,6
+G,The Lithium Iron Phosphate Battery,1
+G,The Memristor,1
+G,The OLED,278
+G,The Optical Fiber,4
+G,The Quantum Computer,1
+G,The Quantum Dot,9
+G,The Smart Workspace,4
+G,The Synthetic Biology,2
+G,The Tablet PC,14
+G,The Trusted Computing Group,1
+G,The Wearable Computer,3
+G,Tram,2
+G,Transfer Learning,1
+G,Trays,50
+G,Trusted Computing Group,1
+G,Ultra High Definition Television,3
+G,Unified Communications,26
+G,Universal Memory,6
+G,Unmanned Vehicle,53
+G,VOIP,2174
+G,Vehicle To Vehicle Communication,4
+G,Vertical Farm,20
+G,Vertical Farming,16
+G,Video Search,3
+G,Video Telepresence,4
+G,Videoconferencing,26
+G,Virtual Assistants,13
+G,Virtual Reality,871
+G,Virtual Retinal Display,1
+G,Virtual Worlds,12
+G,Voice Over Internet Protocol,47
+G,Voice Over Ip Services,32
+G,Wearable Computer,7
+G,Wearable Computers,2
+G,Wearable Devices,96
+G,Wearables,778
+G,Web 2.0,356
+G,Web Platforms,4
+G,Web2.0,3
+G,Whole Genome Sequencing,298
+G,Wi Fi Hot Spots,8
+G,Wifi Hotspots,3
+G,Wikis,3
+G,Wireless,20637
+G,Wireless Communication,295
+G,Wireless Power,47
+G,Wireless Power Transfer,17
+G,Wireless Power Transmission,8
+G,Xbrl,5
+G,Z Ram,4
+H,3 D Printers,57
+H,3 D Transistors,3
+H,3D Display,5
+H,3D Displays,1
+H,3D Printers,141
+H,3D Scanners,2
+H,3D Transistors,10
+H,4D Printing,1
+H,4G,4911
+H,4G Standard,4
+H,5G,12741
+H,802.11Ax,19
+H,802.11G,29
+H,A Bioplastic,38
+H,A Carbon Nanotube,3
+H,A Digital Twin,14
+H,A Flexible Display,1
+H,A Hosted Virtual Desktop,1
+H,A Lithium Ion Battery,4
+H,A Metamaterial,1
+H,A Quantum Computer,1
+H,A Quantum Dot,2
+H,A Service Oriented Architecture,19
+H,A Small Satellite,3
+H,A Smart Speaker,6
+H,A Smart Workspace,1
+H,A Software Defined Radio,7
+H,A Solid State Battery,2
+H,A Solid State Drive,5
+H,A Virtual Assistant,1
+H,AR Cloud,53
+H,Activity Stream,3
+H,Activity Streams,1
+H,Aerogel,324
+H,Aerogels,99
+H,Airborne Networking,11
+H,Ajax,81
+H,Ambient Intelligence,6
+H,Amorphous Metal,1
+H,An Airborne Network,1
+H,An Electric Car,11
+H,Android,3175
+H,Answering Machine,1
+H,Apple Pay,271
+H,Artificial Intelligence,605
+H,Augmented Intelligence,13
+H,Augmented Reality,1025
+H,Autonomous Car,45
+H,BYOD,157
+H,Big Data,2438
+H,Biometric,471
+H,Biometric Information,7
+H,Biometrics,437
+H,Bioplastic,65
+H,Blockchain,1027
+H,Brain Computer Interface,7
+H,Brain Computer Interfaces,3
+H,Carbon Nanotube,37
+H,Carbon Nanotubes,25
+H,Cloud Computing,1802
+H,Cognitive Computing,28
+H,Collective Intelligence,1
+H,Commercial Drones,5
+H,Commercial Uavs,1
+H,Complex Event Processing,15
+H,Concentrated Solar Power,26
+H,Conductive Polymer,12
+H,Conductive Polymers,3
+H,Connected Home,654
+H,Consumerization,61
+H,Content Analytics,1
+H,Conversational Ai Platform,3
+H,Conversational Interfaces,3
+H,Crowdsourcing,11
+H,Cryptocurrency,274
+H,Data Mining,18
+H,Data Science,126
+H,Differential Privacy,1
+H,Digital Currency,49
+H,Digital Money,17
+H,Digital Rights Management,12
+H,Digital Security,5
+H,Digital Twin,66
+H,Directed Energy Weapons,5
+H,Distributed Ledger,33
+H,Distributed Ledgers,1
+H,Distributed Storage,1
+H,Driverless Car,17
+H,Drone,391
+H,Drones,300
+H,E Book Readers,22
+H,E Bookreaders,1
+H,Ebook Readers,6
+H,Edge  Analytics,2
+H,Edge AI,36
+H,Edge Analytics,2
+H,Edge Computing,44
+H,Electric Automobile,3
+H,Electric Automobiles,3
+H,Electric Car,155
+H,Electric Vehicle,1706
+H,Electric Vehicles,912
+H,Electronic Ink,1
+H,Electronic Paper,3
+H,Energy Harvesting,49
+H,Enterprise Instant Messaging,1
+H,Environmental Design,1
+H,Exascale Computing,4
+H,Extreme Sport,1
+H,Extreme Sports,1
+H,Fishfinders,1
+H,Flexible Display,9
+H,Flexible Displays,4
+H,Flexible Electronics,8
+H,Flywheel Energy Storage,2
+H,Fusion Power,6
+H,Galileo,9
+H,Gamification,41
+H,Geothermal Energy,4
+H,Geothermal Power,4
+H,Gesture Control,20
+H,Gesture Controlled,2
+H,Gesture Recognition,119
+H,Google Glass,1
+H,Graphene,48
+H,Green IT,16
+H,Grid Computing,93
+H,Grid Energy Storage,34
+H,HTML5,66
+H,Hibernation,41
+H,High Temperature Superconductivity,1
+H,High Temperature Superconductors,7
+H,Holographic Display,6
+H,Holography,6
+H,Hosted Virtual Desktops,1
+H,Hybrid Cloud Computing,25
+H,Hybrid Cloud Services,8
+H,IP Telephony,283
+H,IPv6,28
+H,Immersive Virtual Reality,7
+H,In  Memory Analytics,7
+H,In Memory Analytics,7
+H,Inkjet Manufacturing,2
+H,Instant Messaging,110
+H,Interactive Tv,18
+H,Internet Of Things,1936
+H,Internet Tv,30
+H,IoT Platform,165
+H,Ion Drive,1683
+H,Iot Platforms,21
+H,Jet Pack,4
+H,Jetpack,6
+H,Knowledge Graphs,1
+H,LED,2743
+H,LED Lamp,38
+H,Laser Weapon,9
+H,Laser Weapons,2
+H,Li Fi,4
+H,Lifi,1
+H,Light Emitting Diode,4
+H,Light Emitting Diodes,4
+H,Lithium Ion Batteries,27
+H,Lithium Ion Battery,38
+H,Lithium Iron Phosphate Batteries,5
+H,Lithium Iron Phosphate Battery,1
+H,Lithium Metal Batteries,1
+H,Location Aware Applications,3
+H,Location Intelligence,18
+H,Machine Learning,1866
+H,Machine Vision,618
+H,Maglev,4
+H,Magnetic Levitation,2
+H,Mashup,2
+H,Mashups,1
+H,Media Tablet,6
+H,Media Tablets,7
+H,Memristor,1
+H,Mesh Networks,6
+H,Metabolomics,8
+H,Metamaterial,3
+H,Metamaterials,1
+H,Micro Fuel Cells,18
+H,Mobile Collaboration,10
+H,Multimedia Messaging Service,14
+H,NFC,553
+H,Nanofiber,12
+H,Nanomaterials,80
+H,Nanotech,18
+H,Nanotechnology,83
+H,Nanotube,47
+H,Nanotubes,5
+H,Natural Language Processing,2
+H,Neuromorphic Computing,4
+H,Next Generation Memory,3
+H,Nfc Payment,4
+H,OLED,1696
+H,OLED Da,19
+H,OLED Displays,138
+H,OLED Technology,127
+H,Ocean Thermal Energy,3
+H,Ocean Thermal Energy Conversion,3
+H,Oculus Rift,7
+H,Oculus Vr,2
+H,Oled Devices,3
+H,Online Video,92
+H,Optical Computing,1
+H,Optical Fiber,32
+H,Optical Fibers,1
+H,Optical Fibre,1
+H,Optical Transistor,1
+H,Organic Light Emitting Diode,5
+H,Personal Aircraft,1
+H,Personal Analytics,1
+H,Pervasive Wireless,7
+H,Phase Change Memory,2
+H,Podcasting,25
+H,Power Harvesting,3
+H,Predictive Analytics,147
+H,Private Cloud Computing,12
+H,Private Cloud Services,10
+H,Project Loon,40
+H,Quantum Computer,9
+H,Quantum Computers,11
+H,Quantum Computing,81
+H,Quantum Dot,23
+H,Radio Frequency Identification,18
+H,Really Simple Syndication,1
+H,Realtime Search,2
+H,Resistive Random Access Memory,1
+H,Robotic Surgery,199
+H,SOA,434
+H,Service Oriented Architecture,105
+H,Simple Syndication,1
+H,Small Satellite,67
+H,Small Satellites,26
+H,Smart Fabric,1
+H,Smart Grid,990
+H,Smart Grids,36
+H,Smart Highway,15
+H,Smart Road,1
+H,Smart Speaker,220
+H,Smart Watches,19
+H,Smart Workspace,7
+H,Smartphone,362
+H,Smartphones,62
+H,Social Analytics,11
+H,Social Network Analysis,1
+H,Social TV,19
+H,Software Defined Radio,63
+H,Software Defined Radios,12
+H,Solar Sail,1
+H,Solar Sails,1
+H,Solid State Batteries,6
+H,Solid State Battery,6
+H,Solid State Battery Technology,1
+H,Solid State Drive,215
+H,Solid State Drives,123
+H,Space Solar Power,1
+H,Speech Recognition,165
+H,Spintronics,17
+H,Stealth Technology,5
+H,Super Capacitor,2
+H,Supercapacitors,1
+H,T Ram,3525
+H,T Rays,1
+H,Tablet PC,108
+H,Tablet PCs,64
+H,Telepresence,100
+H,Text Analytics,13
+H,Text Mining,1
+H,The Aerogel,31
+H,The Biometrics,13
+H,The Carbon Nanotube,1
+H,The Digital Twin,3
+H,The Jet Pack,1
+H,The Jetpack,3
+H,The Light Emitting Diode,1
+H,The Lithium Ion Battery,6
+H,The Memristor,1
+H,The OLED,278
+H,The Optical Fiber,4
+H,The Quantum Dot,9
+H,The Smart Grid,230
+H,The Smart Workspace,4
+H,The Smartgrid,6
+H,The Tablet PC,14
+H,The Trusted Computing Group,1
+H,These Nanomaterials,2
+H,Tram,2
+H,Trays,50
+H,Trusted Computing Group,1
+H,Ultra High Definition Television,3
+H,Ultra High Definition Tv,5
+H,Unified Communications,26
+H,Universal Memory,6
+H,VOIP,2174
+H,Vehicle To Vehicle Communication,4
+H,Video Search,3
+H,Video Telepresence,4
+H,Videoconferencing,26
+H,Virtual Assistants,13
+H,Virtual Reality,871
+H,Vitrification,3
+H,Voice Over Internet Protocol,47
+H,Voice Over Ip Services,32
+H,Wearable Computer,7
+H,Wearable Computers,2
+H,Wearable Devices,96
+H,Wearables,778
+H,Web 2.0,356
+H,Web Platforms,4
+H,Web2.0,3
+H,Wi Fi Hot Spots,8
+H,Wifi Hotspots,3
+H,Wikis,3
+H,Wireless,20637
+H,Wireless Communication,295
+H,Wireless Power,47
+H,Wireless Power Transfer,17
+H,Wireless Power Transmission,8
+H,Z Ram,4

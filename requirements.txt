@@ -1,0 +1,11 @@
+pandas
+numpy
+ftfy
+nltk
+torch
+transformers
+matplotlib
+seaborn
+wordcloud
+beautifulsoup4
+lxml

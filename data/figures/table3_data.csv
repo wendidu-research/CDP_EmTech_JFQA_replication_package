@@ -1,0 +1,64 @@
+year,rank,technology,references
+2002,1,ip telephony,34
+2002,2,biometric,20
+2002,3,data mining,18
+2003,1,voip,116
+2003,2,ip telephony,105
+2003,3,instant messaging,34
+2004,1,voip,477
+2004,2,ip telephony,144
+2004,3,smartphone,94
+2005,1,voip,638
+2005,2,smartphone,53
+2005,3,service oriented architecture,37
+2006,1,voip,617
+2006,2,soa,224
+2006,3,biotechnology,146
+2007,1,wireless,4783
+2007,2,voip,326
+2007,3,oled,165
+2008,1,wireless,3995
+2008,2,oled,143
+2008,3,biotechnology,120
+2009,1,wireless,3810
+2009,2,4g,359
+2009,3,cloud computing,297
+2010,1,wireless,4128
+2010,2,4g,809
+2010,3,cloud computing,424
+2011,1,wireless,3921
+2011,2,4g,1099
+2011,3,cloud computing,406
+2012,1,t ram,911
+2012,2,4g,836
+2012,3,big data,597
+2013,1,led,1111
+2013,2,t ram,899
+2013,3,4g,734
+2014,1,led,954
+2014,2,t ram,926
+2014,3,big data,573
+2015,1,t ram,789
+2015,2,led,678
+2015,3,big data,469
+2016,1,5g,665
+2016,2,internet of things,373
+2016,3,android,318
+2017,1,5g,1021
+2017,2,machine learning,651
+2017,3,artificial intelligence,420
+2018,1,5g,2408
+2018,2,machine learning,842
+2018,3,blockchain,404
+2019,1,5g,4220
+2019,2,ion drive,466
+2019,3,android,402
+2020,1,5g,4244
+2020,2,ion drive,406
+2020,3,android,199
+2021,1,ion drive,492
+2021,2,android,321
+2021,3,green hydrogen,192
+2022,1,android,310
+2022,2,green hydrogen,233
+2022,3,augmented reality,108
